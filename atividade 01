@@ -1,0 +1,9 @@
+# Atividade 1 – "Meu primeiro Hello World"
+# Este programa exibe uma mensagem no console
+
+def main():
+    print("👉 Bem-vindo ao curso de Desenvolvimento Desktop!")
+
+# Chamada da função principal
+if __name__ == "__main__":
+    main()
